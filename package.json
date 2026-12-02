@@ -7,7 +7,10 @@
     "dev": "vite",
     "check": "vue-tsc --noEmit",
     "build": "npm run check && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:play": "node --experimental-strip-types --loader ./scripts/ts-resolve-loader.mjs scripts/check-play.ts",
+    "test:play-store": "node --experimental-strip-types --loader ./scripts/ts-resolve-loader.mjs scripts/check-play-store.ts",
+    "test": "npm run test:play && npm run test:play-store"
   },
   "dependencies": {
     "@fontsource/barlow": "5.2.8",
